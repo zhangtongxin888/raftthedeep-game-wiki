@@ -3,7 +3,7 @@
 <!-- check:start -->
 ## 自动检查
 
-站点目录 `/workspace/roblox-site-projects/raftthedeep-game-wiki/out`，HTML 17 个：内容页 13，首页 1，法律页 2，noindex 0，404 1。
+站点目录 `out`，HTML 17 个：内容页 13，首页 1，法律页 2，noindex 0，404 1。
 
 ### 六项指标
 
