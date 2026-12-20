@@ -1,0 +1,194 @@
+[
+  {
+    "url": "/",
+    "type": "home",
+    "query": [
+      "Raft The Deep",
+      "Raft The Deep wiki",
+      "Raft The Deep expansion"
+    ]
+  },
+  {
+    "url": "/release-date-platforms-price/",
+    "type": "guide",
+    "section": "start",
+    "nav": "Release & Price",
+    "aliases": [
+      "release date",
+      "Early 2027",
+      "price"
+    ],
+    "query": [
+      "Raft The Deep release date",
+      "Raft The Deep price",
+      "Raft The Deep platforms"
+    ]
+  },
+  {
+    "url": "/reveal-trailer-breakdown/",
+    "type": "guide",
+    "section": "start",
+    "nav": "Trailer Breakdown",
+    "aliases": [
+      "reveal trailer",
+      "trailer"
+    ],
+    "query": [
+      "Raft The Deep trailer",
+      "Raft The Deep reveal trailer breakdown"
+    ]
+  },
+  {
+    "url": "/updates/",
+    "type": "updates",
+    "section": "start",
+    "nav": "Updates",
+    "query": [
+      "Raft The Deep updates",
+      "Raft patch notes",
+      "Raft 1.1"
+    ]
+  },
+  {
+    "url": "/links/",
+    "type": "links",
+    "section": "start",
+    "nav": "Official Links",
+    "query": [
+      "Raft The Deep Steam",
+      "Raft official links"
+    ]
+  },
+  {
+    "url": "/diving-bell-and-underwater-exploration/",
+    "type": "guide",
+    "section": "deep",
+    "nav": "Diving Bell",
+    "aliases": [
+      "diving bell",
+      "subaquatic biomes"
+    ],
+    "query": [
+      "Raft The Deep diving bell",
+      "Raft underwater exploration"
+    ]
+  },
+  {
+    "url": "/sunken-ruins-and-puzzles/",
+    "type": "guide",
+    "section": "deep",
+    "nav": "Sunken Ruins & Puzzles",
+    "aliases": [
+      "sunken ruins",
+      "perilous puzzles"
+    ],
+    "query": [
+      "Raft The Deep sunken ruins",
+      "Raft The Deep puzzles"
+    ]
+  },
+  {
+    "url": "/how-to-prepare-for-the-deep/",
+    "type": "guide",
+    "section": "prep",
+    "nav": "Save Prep Checklist",
+    "aliases": [
+      "prepare for The Deep",
+      "save checklist"
+    ],
+    "query": [
+      "how to prepare for Raft The Deep",
+      "Raft The Deep save checklist"
+    ]
+  },
+  {
+    "url": "/base-game-story-recap/",
+    "type": "guide",
+    "section": "prep",
+    "nav": "Base Story Order",
+    "aliases": [
+      "Utopia",
+      "Varuna Point",
+      "story islands"
+    ],
+    "query": [
+      "Raft story islands in order",
+      "Raft base game story recap"
+    ]
+  },
+  {
+    "url": "/underwater-gear-and-survival/",
+    "type": "guide",
+    "section": "prep",
+    "nav": "Underwater Gear",
+    "aliases": [
+      "Flippers",
+      "Oxygen Bottle",
+      "Headlamp"
+    ],
+    "query": [
+      "Raft underwater gear",
+      "Raft diving gear guide"
+    ]
+  },
+  {
+    "url": "/beginner-guide/",
+    "type": "guide",
+    "section": "prep",
+    "nav": "Beginner Guide",
+    "query": [
+      "Raft beginner guide",
+      "how to start Raft before The Deep"
+    ]
+  },
+  {
+    "url": "/co-op-and-cross-play/",
+    "type": "guide",
+    "section": "tech",
+    "nav": "Co-op & Cross-Play",
+    "aliases": [
+      "cross-play",
+      "Raft 1.1"
+    ],
+    "query": [
+      "Raft The Deep co-op",
+      "Raft crossplay PC PS5 Xbox"
+    ]
+  },
+  {
+    "url": "/pc-requirements-and-platforms/",
+    "type": "guide",
+    "section": "tech",
+    "nav": "PC Specs & Platforms",
+    "aliases": [
+      "system requirements",
+      "PS5",
+      "Xbox Series X|S"
+    ],
+    "query": [
+      "Raft The Deep system requirements",
+      "Raft PC specs"
+    ]
+  },
+  {
+    "url": "/faq/",
+    "type": "guide",
+    "section": "tech",
+    "nav": "FAQ",
+    "query": [
+      "Raft The Deep FAQ",
+      "is Raft The Deep free",
+      "do I need Raft base game"
+    ]
+  },
+  {
+    "url": "/privacy/",
+    "type": "legal",
+    "nav": "Privacy"
+  },
+  {
+    "url": "/terms/",
+    "type": "legal",
+    "nav": "Terms"
+  }
+]

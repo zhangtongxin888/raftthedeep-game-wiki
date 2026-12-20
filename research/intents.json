@@ -1,0 +1,54 @@
+{
+  "game": "Raft: The Deep",
+  "collected_at": "2026-12-19",
+  "items": [
+    {
+      "query": "Raft The Deep release date",
+      "type": "status",
+      "source": "Steam Announcement Dec 18 2026",
+      "priority": 1
+    },
+    {
+      "query": "Raft The Deep price free or paid",
+      "type": "purchase",
+      "source": "Community & press coverage",
+      "priority": 1
+    },
+    {
+      "query": "Raft The Deep trailer breakdown",
+      "type": "status",
+      "source": "YouTube Reveal Trailer v_J1i9PC65k",
+      "priority": 1
+    },
+    {
+      "query": "Raft The Deep diving bell",
+      "type": "guide",
+      "source": "Steam Announcement Dec 18 2026",
+      "priority": 1
+    },
+    {
+      "query": "how to prepare for Raft The Deep",
+      "type": "guide",
+      "source": "Returning player intent",
+      "priority": 2
+    },
+    {
+      "query": "Raft story islands in order",
+      "type": "progress",
+      "source": "Base game prep intent",
+      "priority": 2
+    },
+    {
+      "query": "Raft The Deep crossplay PS5 Xbox",
+      "type": "status",
+      "source": "Raft 1.1 Cross-play update",
+      "priority": 2
+    },
+    {
+      "query": "Raft PC system requirements",
+      "type": "status",
+      "source": "Steam AppID 648800",
+      "priority": 3
+    }
+  ]
+}

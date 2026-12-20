@@ -1,0 +1,56 @@
+{
+ "pages": 17,
+ "metrics": {
+  "content_pages": 13,
+  "thin_pages": [],
+  "dirty_pages": {},
+  "share_300_words": 0.923,
+  "words_median": 370,
+  "words_p10": 329,
+  "words_total": 4813,
+  "body_links_median": 5,
+  "body_links_under_3": [],
+  "article_pages_300_1200": 12,
+  "pages_with_table": 6,
+  "advice_per_1000_words": 7.9,
+  "source_talk_pages": {},
+  "source_talk_per_1000_words": 0.0,
+  "fake_test_pages": [],
+  "faq_pages": 0,
+  "sidebar_pages": 13,
+  "imgs_without_size": [],
+  "home": {
+   "words": 788,
+   "links": 83,
+   "image_near_top": true,
+   "table_before_image": false,
+   "nav_toggle": true
+  }
+ },
+ "mechanical": {
+  "坏链": [],
+  "缺图或缺资源": [],
+  "重复的 title": [],
+  "缺 title": [],
+  "重复的 description": [],
+  "缺 description": [],
+  "重复的 H1": [],
+  "H1 不是恰好一个": [],
+  "缺 canonical": [],
+  "html lang 缺失": [],
+  "sitemap 与页面不一致": [],
+  "缺 robots.txt 或 404": [],
+  "法律页或 404 有广告代码": []
+ },
+ "bench": {},
+ "bench_dedicated": 0,
+ "topics": {
+  "total": 13,
+  "covered": 13,
+  "gaps": [],
+  "url_missing_in_out": [],
+  "gap_without_reason": []
+ },
+ "entities": {},
+ "passed": true
+}

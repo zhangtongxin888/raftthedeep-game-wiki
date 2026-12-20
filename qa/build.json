@@ -1,0 +1,118 @@
+{
+ "pages": [
+  {
+   "url": "/",
+   "type": "home",
+   "words": 346,
+   "links": 9,
+   "tables": 1
+  },
+  {
+   "url": "/release-date-platforms-price/",
+   "type": "guide",
+   "words": 399,
+   "links": 4,
+   "tables": 1
+  },
+  {
+   "url": "/reveal-trailer-breakdown/",
+   "type": "guide",
+   "words": 378,
+   "links": 6,
+   "tables": 0
+  },
+  {
+   "url": "/updates/",
+   "type": "updates",
+   "words": 343,
+   "links": 8,
+   "tables": 0
+  },
+  {
+   "url": "/links/",
+   "type": "links",
+   "words": 252,
+   "links": 5,
+   "tables": 0
+  },
+  {
+   "url": "/diving-bell-and-underwater-exploration/",
+   "type": "guide",
+   "words": 313,
+   "links": 5,
+   "tables": 1
+  },
+  {
+   "url": "/sunken-ruins-and-puzzles/",
+   "type": "guide",
+   "words": 318,
+   "links": 5,
+   "tables": 0
+  },
+  {
+   "url": "/how-to-prepare-for-the-deep/",
+   "type": "guide",
+   "words": 337,
+   "links": 6,
+   "tables": 1
+  },
+  {
+   "url": "/base-game-story-recap/",
+   "type": "guide",
+   "words": 400,
+   "links": 6,
+   "tables": 1
+  },
+  {
+   "url": "/underwater-gear-and-survival/",
+   "type": "guide",
+   "words": 306,
+   "links": 5,
+   "tables": 1
+  },
+  {
+   "url": "/beginner-guide/",
+   "type": "guide",
+   "words": 338,
+   "links": 5,
+   "tables": 0
+  },
+  {
+   "url": "/co-op-and-cross-play/",
+   "type": "guide",
+   "words": 381,
+   "links": 6,
+   "tables": 0
+  },
+  {
+   "url": "/pc-requirements-and-platforms/",
+   "type": "guide",
+   "words": 352,
+   "links": 4,
+   "tables": 1
+  },
+  {
+   "url": "/faq/",
+   "type": "guide",
+   "words": 348,
+   "links": 7,
+   "tables": 0
+  },
+  {
+   "url": "/privacy/",
+   "type": "legal",
+   "words": 169,
+   "links": 0,
+   "tables": 0
+  },
+  {
+   "url": "/terms/",
+   "type": "legal",
+   "words": 117,
+   "links": 0,
+   "tables": 0
+  }
+ ],
+ "planned_not_written": [],
+ "warnings": []
+}

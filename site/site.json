@@ -1,0 +1,111 @@
+{
+  "name": "Raft: The Deep Wiki",
+  "game": "Raft: The Deep",
+  "platform": "Steam",
+  "base_url": "https://raftthedeep-game.wiki",
+  "lang": "en",
+  "updated": "2026-12-19",
+  "tagline": "Independent guide to Redbeet Interactive's Raft: The Deep expansion (coming Early 2027): diving bell details, sunken ruins, trailer breakdown, base-game preparation, co-op cross-play, and PC specs.",
+  "theme": {
+    "preset": "ink",
+    "colors": {
+      "accent": "#0ea5e9",
+      "accent_ink": "#ffffff",
+      "accent2": "#0284c7",
+      "link": "#38bdf8"
+    },
+    "fonts": {
+      "display": "cinzel",
+      "body": "inter"
+    }
+  },
+  "logo": "assets/steam/header.jpg",
+  "hero": {
+    "image": "assets/steam/trailer-hero.jpg",
+    "image_alt": "Raft: The Deep official expansion reveal trailer showing the diving bell descending underwater",
+    "layout": "overlay",
+    "quote": "Let the diving bell submerse you and take you to waters filled with untold tales, perilous puzzles, and the sunken ruins of a hopeful past.",
+    "badges": [
+      {
+        "label": "Window",
+        "value": "Early 2027"
+      },
+      {
+        "label": "Base Game",
+        "value": "Raft (Steam / PS5 / Xbox)"
+      },
+      {
+        "auto": "pages"
+      },
+      {
+        "auto": "updated"
+      }
+    ],
+    "buttons": [
+      {
+        "label": "Release & Price",
+        "url": "/release-date-platforms-price/"
+      },
+      {
+        "label": "Trailer Breakdown",
+        "url": "/reveal-trailer-breakdown/"
+      },
+      {
+        "label": "Diving Bell Guide",
+        "url": "/diving-bell-and-underwater-exploration/"
+      },
+      {
+        "label": "Save Prep Checklist",
+        "url": "/how-to-prepare-for-the-deep/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "start",
+      "label": "Expansion Info",
+      "blurb": "Early 2027 release window, reveal trailer breakdown, official updates, and verified links.",
+      "image": "assets/steam/trailer-hero.jpg"
+    },
+    {
+      "id": "deep",
+      "label": "The Deep Features",
+      "blurb": "Confirmed diving bell descent, subaquatic biomes, sunken ruins, and perilous puzzles.",
+      "image": "assets/steam/ss-1.jpg"
+    },
+    {
+      "id": "prep",
+      "label": "Base Game & Prep",
+      "blurb": "How to prepare your Raft save, all 8 base-game story islands, underwater gear, and beginner basics.",
+      "image": "assets/steam/ss-2.jpg"
+    },
+    {
+      "id": "tech",
+      "label": "Co-op, Specs & FAQ",
+      "blurb": "Raft 1.1 cross-play co-op, official PC system requirements, platforms, and FAQ.",
+      "image": "assets/steam/ss-3.jpg"
+    }
+  ],
+  "home": {
+    "popular": [
+      "/release-date-platforms-price/",
+      "/reveal-trailer-breakdown/",
+      "/diving-bell-and-underwater-exploration/",
+      "/sunken-ruins-and-puzzles/",
+      "/how-to-prepare-for-the-deep/",
+      "/base-game-story-recap/",
+      "/underwater-gear-and-survival/",
+      "/co-op-and-cross-play/",
+      "/pc-requirements-and-platforms/",
+      "/faq/"
+    ]
+  },
+  "autolink": {
+    "enabled": true,
+    "max": 8,
+    "exclude": [
+      "Steam",
+      "Raft"
+    ]
+  }
+}

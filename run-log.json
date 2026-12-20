@@ -1,0 +1,18 @@
+{
+ "game": "Raft: The Deep",
+ "platform": "Steam",
+ "flow": "game-wiki-site-builder",
+ "toolkit_version": "0.2.0",
+ "runner": "",
+ "model": "",
+ "cost_usd": null,
+ "form": "",
+ "stages": [],
+ "pages_total": 0,
+ "pages_by_type": {},
+ "entities_total": 0,
+ "facts_audited": 0,
+ "facts_matched": 0,
+ "gaps": [],
+ "launched_at": null
+}

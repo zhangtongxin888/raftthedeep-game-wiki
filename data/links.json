@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "label": "Raft: The Deep Official Steam Announcement (Dec 18, 2026)",
+      "url": "https://store.steampowered.com/news/app/648800/view/618845604788830830",
+      "note": "Primary announcement post from Redbeet Interactive confirming the Early 2027 release window and reveal trailer.",
+      "official": true
+    },
+    {
+      "label": "Raft on Steam (AppID 648800)",
+      "url": "https://store.steampowered.com/app/648800/Raft/",
+      "note": "Official Steam store page for the base game Raft, PC specs, pricing, and community news hub.",
+      "official": true
+    },
+    {
+      "label": "Raft: The Deep Reveal Trailer (YouTube)",
+      "url": "https://www.youtube.com/watch?v=v_J1i9PC65k",
+      "note": "Official reveal trailer showcasing the diving bell and underwater ruins.",
+      "official": true
+    },
+    {
+      "label": "Official Raft Website (Redbeet Interactive)",
+      "url": "https://raft-game.com/",
+      "note": "Developer homepage for Raft news, FAQs, and official community channels.",
+      "official": true
+    },
+    {
+      "label": "PC Gamer Coverage: Raft Gets Its First Expansion",
+      "url": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
+      "note": "Coverage of the reveal trailer, diving bell premise, and Raft's post-1.0 history.",
+      "official": false
+    }
+  ]
+}

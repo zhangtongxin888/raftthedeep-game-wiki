@@ -1,0 +1,29 @@
+{
+  "items": [
+    {
+      "date": "2026-12-18",
+      "title": "Raft: The Deep - Expansion Coming Early 2027",
+      "summary": "Redbeet Interactive officially announced Raft's first major expansion, 'The Deep', with a reveal trailer featuring a diving bell descending into subaquatic biomes, perilous puzzles, and sunken ruins. Targeted for Early 2027."
+    },
+    {
+      "date": "2026-03-12",
+      "title": "Raft 1.1.01 Hotfix (Default Branch)",
+      "summary": "Fixed a save/load issue when naming a world with a trailing period, disabled PlayFab voice chat by default for new users (toggleable in Pause Menu / Social / Lobby UI), and updated Social UI controls."
+    },
+    {
+      "date": "2026-03-10",
+      "title": "Raft 1.1: Cross-Play Sails to the Default Branch",
+      "summary": "Promoted PC-to-Console cross-play (Steam, PlayStation 5, Xbox Series X|S) from the Steam Beta Branch to the main default branch alongside quality-of-life updates."
+    },
+    {
+      "date": "2024-12-04",
+      "title": "PlayStation 5, Xbox Series X|S & Cross-Play Surprise Launch",
+      "summary": "Raft launched on PlayStation 5 and Xbox Series X|S with cross-play support (initially paired with a PC Steam Beta Branch)."
+    },
+    {
+      "date": "2022-06-20",
+      "title": "Raft 1.0: The Final Chapter",
+      "summary": "Raft left Early Access with the 1.0 Final Chapter release, adding Varuna Point, Temperance, and Utopia to complete the base game's eight-island story arc."
+    }
+  ]
+}
